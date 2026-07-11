@@ -1,0 +1,17 @@
+# Build Artifacts
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
