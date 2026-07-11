@@ -224,7 +224,7 @@ Concurrency is achieved using:
 
 ## Time Complexity
 
-| Operation | Average Complexity |
+| Operation | Average Time Complexity |
 |-----------|-------------------:|
 | PUT | O(log n) |
 | GET | O(1) |
